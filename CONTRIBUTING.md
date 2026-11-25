@@ -42,9 +42,7 @@ When I try to upload an image larger than 50MB, the app crashes with a 500 error
 
 **Error:**
 ```
-MemoryError: unable to allocate 2.5 GiB for an array
-```
-```
+MemoryError: unable to allocate 2.5 GiB for an array 
 
 ### Suggesting Enhancements 💡
 
