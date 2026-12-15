@@ -114,8 +114,8 @@ Start experimenting with **built-in models immediately** — no setup needed bey
 
 ### 1. Clone & Setup
 ```bash
-git clone https://github.com/agentic-inquisit/open-ml-foundry.git
-cd open-ml-foundry
+git clone https://github.com/agentic-inquisit/open-model-foundry.git
+cd open-model-foundry
 
 # Run setup (checks dependencies, creates venv, installs packages)
 ./setup.sh
@@ -251,7 +251,7 @@ Implemented in `core/session_store.py`, `llm/`, `serving/session_api.py`, `servi
 ## 📁 Project Structure
 
 ```
-open-ml-foundry/
+open-model-foundry/
 ├── core/
 │   └── session_store.py           # ✅ SQLite session + chat-event storage
 │
